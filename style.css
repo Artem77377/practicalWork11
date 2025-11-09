@@ -1,0 +1,180 @@
+html {
+    height: 100%;
+}
+body {
+	font-family: "Noto Sans", sans-serif;
+    min-height: 100%;
+	background-size: cover;
+	margin:0;
+}
+.main{
+	min-height: 100%;
+}
+div {
+	display: flex;
+    flex-direction: column;
+    align-items: center;
+	background-color: #3c3c3c;
+	width:100%;
+	margin: auto;
+}
+button{
+	cursor: pointer;
+}
+.buttonsScore{
+	background-color: transparent;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	margin: auto;
+}
+.buttonsScore button{
+	background-color: transparent;
+	border: 0px;
+	color:white;
+	font-size: 50px;
+	align-items: center;
+	justify-content: center;
+}
+.buttonsScore button:active {
+	transform: scale(0.92);
+}
+.send{
+	font-family: "Noto Sans", sans-serif;
+	color: white;
+	display: block;
+	margin: 0 auto;
+	width: 500px;
+	font-size: 55px;
+	border-radius: 50px;
+	border: none;
+	background-color: darkgray;
+	z-index: 20;
+	margin-bottom: 20px;
+	transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+.send:hover {
+	background-color: #2b2b2b;
+	transform: scale(1.05);
+	box-shadow: 0 0 30px rgba(27, 27, 27, 0.6);
+}
+.send:active {
+	transform: scale(0.97);
+	background-color: #575757;
+}
+
+p {	
+	text-align:center;
+	font-size: 40px;
+	color:White;
+	margin: 0 50px;
+}
+.container{
+	z-index: 20;
+	justify-content: center;
+	margin:0;
+	background-color:transparent;
+    flex-direction:column;
+	width: auto;
+	padding-top: 50px;
+}
+.word{
+	background-color: whitesmoke;
+	border-radius:25px;
+	width: 500px;
+	aspect-ratio: 2/1;
+	font-size: 50px;
+	text-align: center;
+	justify-content: center;
+	margin-bottom: 20px;
+	box-shadow: 0 0 30px 5px rgb(175, 172, 172);
+}
+input{
+	margin:20px 0;
+	font-size: 55px;
+	width:500px;
+	border-radius: 30px;
+	outline: none;
+	border: 0;
+	text-align: center;
+}
+.correct{
+	color: lawngreen;
+}
+.incorrect{
+	color:red;
+}
+#restart{
+	margin-top:20px;
+}
+#noword{
+	color: orangered;
+}
+.answers{
+	flex-direction: row;
+	justify-content: center;
+	margin: 0px;
+}
+.result{
+	color: black;
+	margin-bottom: 20px;
+}
+.close{
+	color:#3c3c3c;
+	padding: 8px 12px;
+    border-radius: 5px;
+}
+.box{
+	position: fixed;
+	background-color: rgba(27, 27, 27, 0.6);
+	justify-content: center;
+	align-items: center;
+	display: none;
+	width: 100%;
+	height: 100%;
+	z-index: 30;
+}
+.modal{
+	background-color: aliceblue;
+	border-radius: 25px;
+	display: none;
+	position: relative;
+	width: 550px;
+	padding:10px;
+	z-index: 35;
+}
+@media (max-width: 600px) {
+  .word{
+    width: 80vw;
+	aspect-ratio: 2/1;
+	font-size: 10vw;
+  }
+  p{
+	font-size: 10vw;
+	margin: 0;
+  }
+  .answers{
+	flex-direction: column;
+}
+.buttonsScore button{
+	font-size: 10vw;
+}
+.send{
+	width: 75vw;
+	font-size: 10vw;
+}
+input{
+	font-size: 10vw;
+	width: 75vw;
+}
+#wordCount{
+	margin: 0 auto;
+}
+#noword{
+	font-size: 8vw;
+}
+.modal{
+	width:80vw;
+}
+
+}
